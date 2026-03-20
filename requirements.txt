@@ -1,0 +1,9 @@
+boto3>=1.34.0
+botocore>=1.34.0
+azure-mgmt-network>=25.0.0
+azure-mgmt-dns>=8.0.0
+azure-identity>=1.15.0
+pytest>=8.0.0
+pytest-mock>=3.12.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
